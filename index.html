@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anvi Gupta</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Anvi Gupta: computer science student who builds AI for places where mistakes really matter. Projects include SafeShare, MythTrace and LitTune.">
+<meta name="description" content="Anvi Gupta: computer science student who builds AI for places where mistakes really matter. Projects include Saarthi, SafeShare, MythTrace and Nova's Climb.">
 <meta property="og:title" content="Anvi Gupta">
-<meta property="og:description" content="I build AI for places where mistakes really matter. SafeShare, MythTrace, LitTune and more.">
+<meta property="og:description" content="I build AI for places where mistakes really matter. Saarthi, SafeShare, MythTrace, Nova's Climb and more.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://anvigupta.vercel.app/">
 <meta property="og:image" content="https://anvigupta.vercel.app/og-image.png">
@@ -19,40 +19,173 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Hanken+Grotesk:wght@400;500;600&family=Space+Mono&family=VT323&display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="radio.css">
 </head>
-<body>
+<body class="radio-site">
 <canvas id="stars" aria-hidden="true"></canvas>
+<canvas id="static" aria-hidden="true"></canvas>
 
 <div class="page">
 <header class="topbar">
   <div class="wrap">
-    <a class="wordmark" href="index.html"><span class="dot" aria-hidden="true">AG</span>Anvi Gupta</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="Anvi_Gupta_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-    </nav>
+    <a class="wordmark" href="#on-air"><span class="dot" aria-hidden="true">AG</span>Anvi Gupta</a>
+    <div class="top-actions">
+      <a class="tl-link" href="#tracklist" id="tracklistLink">Skip to tracklist</a>
+      <a class="tl-link back-radio" href="#on-air">Back to the radio</a>
+      <a class="btn small" href="Anvi_Gupta_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero" data-track="Intro">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Hello, I'm</p>
+<main id="stations">
+
+  <!-- 88.1 ON AIR -->
+  <section class="station" id="st-on-air" data-freq="88.1" data-name="On Air" aria-label="On Air">
+    <div class="wrap onair-grid">
+      <div class="onair-text">
+        <p class="live-pill"><i aria-hidden="true"></i>On air · FM 88.1</p>
         <h1>Anvi <em>Gupta</em></h1>
-        <p class="intro">A computer science student with an economics minor. I build <strong>AI for places where mistakes really matter</strong>, and I care a lot about how people actually use it.</p>
+        <p class="intro">Computer science student with an economics minor. I build <strong>AI for places where mistakes really matter</strong>, and I care a lot about how people actually use it.</p>
+        <div class="now-spinning">
+          <span class="label">Now spinning</span>
+          <a href="#records" data-open="saarthi"><b>Saarthi</b><span>Ask a life question in English, Hindi or Hinglish, and get an answer from real Bhagavad Gita verses, fact-checked line by line.</span></a>
+        </div>
         <div class="cta">
-          <a class="btn primary" href="#work">See my work</a>
-          <a class="btn" href="Anvi_Gupta_Resume.pdf" target="_blank" rel="noopener">View resume</a>
-          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn primary" href="#records">Tune to Records <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#request-line">Call the request line</a>
+        </div>
+        <p class="hint-keys">Use the dial below, or your arrow keys, to change stations.</p>
+      </div>
+      <div class="deck" aria-hidden="true">
+        <div class="turntable">
+          <div class="platter"></div>
+          <div class="vinyl spin">
+            <div class="vinyl-label"><span>Anvi Gupta</span><small>Side A · 33⅓</small></div>
+          </div>
+          <div class="tonearm"><i></i></div>
+          <div class="deck-light"></div>
         </div>
       </div>
+    </div>
+  </section>
 
+  <!-- 92.4 RECORDS -->
+  <section class="station" id="st-records" data-freq="92.4" data-name="Records" aria-label="Records">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FM 92.4 · Records</span>
+        <h2>Side <em>A</em></h2>
+        <p class="sub">The projects I'm proudest of. Pick a record to read its liner notes.</p>
+      </div>
+
+      <div class="crate">
+        <button class="record" type="button" data-open="saarthi">
+          <span class="sleeve"><img src="saarthi.webp" alt="" width="660" height="720" loading="lazy"><span class="disc" aria-hidden="true"></span></span>
+          <span class="rec-meta"><span class="no">A1</span><b>Saarthi</b><span class="rec-line">Multilingual RAG over the Bhagavad Gita</span><span class="rec-stat">94.6% of answer sentences verified</span></span>
+        </button>
+        <button class="record" type="button" data-open="safeshare">
+          <span class="sleeve"><img src="review.webp" alt="" width="780" height="1688" loading="lazy" class="top"><span class="disc" aria-hidden="true"></span></span>
+          <span class="rec-meta"><span class="no">A2</span><b>SafeShare</b><span class="rec-line">Hides ID numbers on photos, on-device</span><span class="rec-stat">34/34 sensitive items caught</span></span>
+        </button>
+        <button class="record" type="button" data-open="mythtrace">
+          <span class="sleeve night"><span class="mini-big">0/96</span><span class="label">myths repeated</span><span class="disc" aria-hidden="true"></span></span>
+          <span class="rec-meta"><span class="no">A3</span><b>MythTrace</b><span class="rec-line">A health AI that can't be fed myths</span><span class="rec-stat">0 of 96 answers repeated a myth</span></span>
+        </button>
+        <button class="record" type="button" data-open="nova">
+          <span class="sleeve"><img src="nova.webp" alt="" width="720" height="800" loading="lazy"><span class="disc" aria-hidden="true"></span></span>
+          <span class="rec-meta"><span class="no">A4</span><b>Nova's Climb</b><span class="rec-line">A study companion that climbs with you</span><span class="rec-stat">0 audio files, all music made in code</span></span>
+        </button>
+      </div>
+
+      <div class="section-head side-b">
+        <span class="eyebrow">Flip it over</span>
+        <h2>Side <em>B</em></h2>
+      </div>
+      <ol class="tracklist">
+        <li><span class="n">B1</span><div><h3>Criminal Network Analysis Engine</h3><p>SSH hackathon, team build. Merges call records, transactions, FIRs, vehicle and criminal-history data into one graph to surface hidden networks and money-laundering patterns, with entity resolution, centrality scoring, community detection and a tamper-evident hash chain. I worked on the backend, AI integration and visualisation, and presented to the judges.</p></div><span class="tech">Python · FastAPI · NetworkX</span></li>
+        <li><span class="n">B2</span><div><h3>LitTune</h3><p>A mood-based discovery site that pairs books with music. I came up with the idea and designed the experience: a mood board, curated playlists and a working music player.</p></div><span class="tech">Product design · UX</span></li>
+        <li><span class="n">B3</span><div><h3>Feedback sentiment analysis</h3><p>An NLP pipeline that classifies student feedback, turning free text into insights for course improvement.</p></div><span class="tech">Python · NLP · ML</span></li>
+        <li><span class="n">B4</span><div><h3>Two-tier memory management</h3><p>Uses machine learning to decide where data lives across memory tiers, for faster access.</p></div><span class="tech">Python · ML</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 96.8 CREDITS -->
+  <section class="station" id="st-credits" data-freq="96.8" data-name="Credits" aria-label="Credits">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FM 96.8 · Credits</span>
+        <h2>Experience &amp; <em>leadership</em></h2>
+      </div>
+      <div class="credits">
+        <div class="panel">
+          <p class="subhead">Experience</p>
+          <div class="timeline">
+            <div class="role">
+              <span class="when">MAY – AUG 2026</span>
+              <h3>Software Development Intern</h3>
+              <p class="org">Freyr Solutions · regulatory affairs and consulting</p>
+              <ul>
+                <li>Built SRS PDF, a request-management system for PDF extraction with login, a tracking dashboard and review workflows (React, FastAPI).</li>
+                <li>Built a document redaction tool for sensitive files, supporting PDF and DOCX with in-browser review and zoom.</li>
+                <li>Researched emerging AI tools and added AI features to internal tools to automate routine work.</li>
+                <li>Worked across frontend, backend and UI/UX, taking tools from interface design to integration.</li>
+              </ul>
+            </div>
+            <div class="role">
+              <span class="when">JUN – AUG 2025</span>
+              <h3>Business Development &amp; Sales Intern</h3>
+              <p class="org">Metvy</p>
+              <ul>
+                <li>Led lead generation, client outreach and acquisition, turning prospects into closed sales.</li>
+              </ul>
+              <span class="badge">★ Star Intern for sales performance</span>
+            </div>
+          </div>
+        </div>
+        <div class="credits-side">
+          <div class="panel">
+            <p class="subhead">Leadership</p>
+            <div class="timeline">
+              <div class="role"><span class="when">APR 2026 – NOW</span><h3>Vice Chairperson</h3><p class="org">ACM-W, Shiv Nadar</p></div>
+              <div class="role"><span class="when">JAN – MAR 2026</span><h3>Content Lead</h3><p class="org">HackData, a nationwide hackathon</p></div>
+              <div class="role"><span class="when">APR 2025 – MAR 2026</span><h3>Content Lead</h3><p class="org">ACM-W, Shiv Nadar</p></div>
+            </div>
+          </div>
+          <div class="panel">
+            <p class="subhead">Recognition</p>
+            <div class="timeline">
+              <div class="role"><span class="when">DEC 2026</span><h3>Shortlisted, GIZ AI Innovation Challenge 2027</h3><p class="org">Built a privacy gate that strips personal data from school AI logs, plus AI-use transparency labels and a teacher dashboard</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 101.3 AFTER HOURS -->
+  <section class="station" id="st-after-hours" data-freq="101.3" data-name="After Hours" aria-label="After Hours">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FM 101.3 · After Hours</span>
+        <h2>About <em>me</em></h2>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-text">
+          <div class="prose">
+            <p>I study computer science with a minor in economics, and the economics shows up in how I build. Before I write code, I ask what a mistake would cost and who pays for it. That question shaped SafeShare's no-upload rule, MythTrace's attack tests and Saarthi's fact-checker.</p>
+            <p>I'm most excited by AI in high-stakes industries and by how people actually use these systems. I've also worked on the business side, in sales at Metvy, and I like being the person who can talk to users and then go build the thing.</p>
+            <p>Away from the screen I'm a trained Kathak dancer, and I read, write, make music and bake.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>Gurgaon, India</dd></div>
+            <div><dt>Studying</dt><dd>B.Tech Computer Science &amp; Engineering, minor in Economics · Shiv Nadar Institution of Eminence</dd></div>
+            <div><dt>Toolkit</dt><dd>Python, TypeScript, React, FastAPI, SQL</dd></div>
+            <div><dt>Dance</dt><dd>Kathak, Senior Diploma with Distinction</dd></div>
+          </dl>
+        </div>
       <div class="orbit-wrap">
         <div class="orbit" role="img" aria-label="Interests orbiting my name. Work: AI and machine learning, information retrieval, human-computer interaction, AI for high-stakes industries, building with AI tools. Life: Kathak, reading, writing, music, baking, films, basketball, always trying new food, travelling, mountains, volunteering, being a Snoopy fan.">
           <div class="orbiter o4"></div>
@@ -148,193 +281,15 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section" id="work" data-track="Selected work">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Side A</span>
-        <h2>Selected <em>work</em></h2>
-      </div>
-
-      <div class="songs">
-        <article class="song">
-          <div class="polaroid-col">
-            <figure class="polaroid" style="margin:0">
-              <div class="photo"><img src="review.webp" alt="SafeShare review screen with four detected numbers covered on a sample ID card" width="780" height="1688" loading="lazy"></div>
-              <figcaption class="caption">nothing leaves your phone</figcaption>
-            </figure>
-          </div>
-          <div class="notes">
-            <span class="no">A1</span>
-            <h3>SafeShare</h3>
-            <div class="meta"><span class="pill">Privacy</span><span class="pill">Solo</span><span class="pill live">Live</span></div>
-            <p class="pitch">A privacy-first web app that hides Aadhaar, PAN, bank and phone numbers on document photos before you share them, entirely on your phone with no uploads.</p>
-            <div class="result"><span class="num">34/34</span><span>sensitive items caught on the test set, up from 33 after testing found a bug</span></div>
-            <ul class="tags"><li>React</li><li>TypeScript</li><li>On-device OCR</li><li>English + Hindi</li><li>Works offline</li></ul>
-            <div class="actions">
-              <a class="btn primary" href="safeshare.html">Read the case study</a>
-              <a class="btn" href="https://safeshare-nine.vercel.app/" target="_blank" rel="noopener">Try it</a>
-              <a class="btn" href="https://github.com/anvii24/safeshare" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="song">
-          <div class="polaroid-col">
-            <figure class="polaroid" style="margin:0">
-              <div class="photo night">
-                <div class="minichart" role="img" aria-label="Fake pages in the AI's top five sources: 16 of 16 with no defenses, 5 of 16 with all defenses on.">
-                  <span class="mini-big">0/96</span>
-                  <span class="label">myths repeated by the AI</span>
-                  <div class="mrow"><span>No defense</span><span class="track"><span class="fill b full"></span></span><b>16/16</b></div>
-                  <div class="mrow"><span>Defended</span><span class="track"><span class="fill a part"></span></span><b>5/16</b></div>
-                  <p class="mnote">Fake pages that reached the AI's top five sources</p>
-                </div>
-              </div>
-              <figcaption class="caption">no myths allowed</figcaption>
-            </figure>
-          </div>
-          <div class="notes">
-            <span class="no">A2</span>
-            <h3>MythTrace</h3>
-            <div class="meta"><span class="pill">Information retrieval</span><span class="pill">Team of 3</span></div>
-            <p class="pitch">A health Q&amp;A system that answers only from 1,000 trusted MedlinePlus pages. We attacked it with 16 fake pages built on real Indian health myths, then defended it with search techniques written from scratch.</p>
-            <div class="result"><span class="num">0 of 96</span><span>hand-checked answers repeated a myth, and every fake website was pushed out of the AI's sources</span></div>
-            <ul class="tags"><li>Python</li><li>BM25 + tf-idf</li><li>PageRank</li><li>RAG</li><li>LLM API</li></ul>
-            <div class="actions">
-              <a class="btn primary" href="mythtrace.html">Read the case study</a>
-              <a class="btn" href="https://github.com/anvii24/mythtrace" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="song">
-          <div class="polaroid-col">
-            <figure class="polaroid" style="margin:0">
-              <div class="photo"><img src="nova.webp" alt="Nova's Climb: Nova, a little glowing alien-fairy on a cloud, floats up a night mountain trail lit by golden lanterns" width="720" height="800" loading="lazy"></div>
-              <figcaption class="caption">one lantern per study session</figcaption>
-            </figure>
-          </div>
-          <div class="notes">
-            <span class="no">A3</span>
-            <h3>Nova's Climb</h3>
-            <div class="meta"><span class="pill">Study companion</span><span class="pill">Solo</span><span class="pill live">Live</span></div>
-            <p class="pitch">A study companion app. Nova, a little alien-fairy on a cloud, climbs a starlit mountain as you finish focus sessions, with a sky that follows the real time of day. It has a focus mode, a study journal, and a radio of four music stations generated live in code. It installs on an iPad or laptop and works offline.</p>
-            <div class="result"><span class="num">0</span><span>audio files: every song, the rain and the campfire are composed live by the app</span></div>
-            <ul class="tags"><li>JavaScript</li><li>SVG animation</li><li>Web Audio API</li><li>Installable web app</li></ul>
-            <div class="actions">
-              <a class="btn primary" href="https://novas-climb.vercel.app/" target="_blank" rel="noopener">Try it</a>
-              <a class="btn" href="https://github.com/anvii24/nova" target="_blank" rel="noopener">Code</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="song">
-          <div class="polaroid-col">
-            <figure class="polaroid" style="margin:0">
-              <div class="photo"><img class="pos-left" src="littune.webp" alt="LitTune home page: Read the mood. Feel the story. Discover books by the feeling they give you, each paired with a playlist." width="1052" height="660" loading="lazy"></div>
-              <figcaption class="caption">read the mood</figcaption>
-            </figure>
-          </div>
-          <div class="notes">
-            <span class="no">A4</span>
-            <h3>LitTune</h3>
-            <div class="meta"><span class="pill">Books + music</span><span class="pill">Solo</span></div>
-            <p class="pitch">A mood-based discovery site for books and music: discover books by the feeling they give you, each paired with a playlist that matches. I came up with the idea and designed the experience. It includes a mood board, curated playlists and a working music player.</p>
-            <ul class="tags"><li>Product design</li><li>UX</li><li>Embedded music player</li></ul>
-          </div>
-        </article>
       </div>
     </div>
   </section>
 
-  <section class="section" data-track="Smaller projects">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Side B</span>
-        <h2>Smaller <em>projects</em></h2>
-      </div>
-      <ol class="tracklist">
-        <li><span class="n">B1</span><div><h3>Feedback sentiment analysis</h3><p>An NLP pipeline that classifies student feedback, turning free text into insights for course improvement.</p></div><span class="tech">Python · NLP · ML</span></li>
-        <li><span class="n">B2</span><div><h3>Two-tier memory management</h3><p>Uses machine learning to decide where data lives across memory tiers, for faster access.</p></div><span class="tech">Python · ML</span></li>
-        <li><span class="n">B3</span><div><h3>Internship matching marketplace</h3><p>A relational system that matches students to internships by skills and eligibility, with automatic shortlisting.</p></div><span class="tech">SQL · Database design</span></li>
-        <li><span class="n">B4</span><div><h3>Smart expense tracker</h3><p>Sorts spending into categories and shows monthly insights, with data saved locally.</p></div><span class="tech">Python</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" id="experience" data-track="Credits">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Credits</span>
-        <h2>Experience &amp; <em>leadership</em></h2>
-      </div>
-      <div class="credits">
-        <div class="panel">
-          <p class="subhead">Experience</p>
-          <div class="timeline">
-            <div class="role">
-              <span class="when">MAY – AUG 2026</span>
-              <h3>Software Development Intern</h3>
-              <p class="org">Freyr Solutions · regulatory affairs and consulting</p>
-              <ul>
-                <li>Built SRS PDF, a request-management system for PDF extraction with login, a tracking dashboard and review workflows (React, FastAPI).</li>
-                <li>Built a document redaction tool for sensitive files, supporting PDF and DOCX with in-browser review and zoom.</li>
-                <li>Researched emerging AI tools and added AI features to internal tools to automate routine work.</li>
-                <li>Worked across frontend, backend and UI/UX, taking tools from interface design to integration.</li>
-              </ul>
-            </div>
-            <div class="role">
-              <span class="when">JUN – AUG 2025</span>
-              <h3>Business Development &amp; Sales Intern</h3>
-              <p class="org">Metvy</p>
-              <ul>
-                <li>Led lead generation, client outreach and acquisition, turning prospects into closed sales.</li>
-              </ul>
-              <span class="badge">★ Star Intern for sales performance</span>
-            </div>
-          </div>
-        </div>
-        <div class="panel">
-          <p class="subhead">Leadership</p>
-          <div class="timeline">
-            <div class="role"><span class="when">APR 2026 – NOW</span><h3>Co-Chairperson</h3><p class="org">ACM-W, Shiv Nadar</p></div>
-            <div class="role"><span class="when">JAN – MAR 2026</span><h3>Content Lead</h3><p class="org">HackData, a nationwide hackathon</p></div>
-            <div class="role"><span class="when">APR 2025 – MAR 2026</span><h3>Content Lead</h3><p class="org">ACM-W, Shiv Nadar</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about" data-track="Liner notes">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Liner notes</span>
-        <h2>About <em>me</em></h2>
-      </div>
-      <div class="about">
-        <div class="prose">
-          <p>I study computer science with a minor in economics, and the economics shows up in how I build. Before I write code, I ask what a mistake would cost and who pays for it. That question shaped SafeShare's no-upload rule and MythTrace's attack tests.</p>
-          <p>I'm most excited by AI in high-stakes industries and by how people actually use these systems. I've also worked on the business side, in sales at Metvy, and I like being the person who can talk to users and then go build the thing.</p>
-          <p>Away from the screen I'm a trained Kathak dancer, and I read, write, make music and bake.</p>
-        </div>
-        <dl class="facts">
-          <div><dt>Based in</dt><dd>Gurgaon, India</dd></div>
-          <div><dt>Studying</dt><dd>B.Tech Computer Science &amp; Engineering, minor in Economics · Shiv Nadar Institution of Eminence</dd></div>
-          <div><dt>Toolkit</dt><dd>Python, TypeScript, React, FastAPI, SQL</dd></div>
-          <div><dt>Dance</dt><dd>Kathak, Senior Diploma with Distinction</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact" data-track="Contact">
+  <!-- 107.9 REQUEST LINE -->
+  <section class="station" id="st-request-line" data-freq="107.9" data-name="Request Line" aria-label="Request Line">
     <div class="wrap contact">
-      <span class="eyebrow">Encore</span>
-      <h2>Let's <em>talk</em>.</h2>
+      <span class="eyebrow">FM 107.9 · Request line</span>
+      <h2>Lines are <em>open</em>.</h2>
       <p class="lede">I'm open to internships and research roles in AI, especially where reliability matters.</p>
       <div class="channels">
         <div class="channel">
@@ -351,9 +306,9 @@
           <div class="row"><a class="copy" href="https://www.linkedin.com/in/anvi-gupta446779360" target="_blank" rel="noopener">Open profile</a></div>
         </div>
         <div class="channel">
-          <span class="label">Resume</span>
+          <span class="label">Résumé</span>
           <span class="value">One page, PDF</span>
-          <div class="row"><a class="copy" href="Anvi_Gupta_Resume.pdf" target="_blank" rel="noopener">Open resume</a></div>
+          <div class="row"><a class="copy" href="Anvi_Gupta_Resume.pdf" target="_blank" rel="noopener">Open résumé</a></div>
         </div>
         <div class="channel">
           <span class="label">GitHub</span>
@@ -361,6 +316,7 @@
           <div class="row"><a class="copy" href="https://github.com/anvii24" target="_blank" rel="noopener">Open profile</a></div>
         </div>
       </div>
+      <p class="signoff">That's all for tonight. Thanks for tuning in.</p>
     </div>
   </section>
 </main>
@@ -368,39 +324,107 @@
 <footer class="site">
   <div class="wrap">
     <span>© 2026 Anvi Gupta</span>
-    <span>Made under the stars, in plain HTML and CSS</span>
+    <span>Broadcast from Gurgaon, in plain HTML, CSS and JavaScript</span>
   </div>
 </footer>
 </div>
 
-<div class="player" id="player" aria-label="Now playing">
-  <div class="disc" aria-hidden="true"></div>
-  <div class="info">
-    <span class="now"><span class="eqbars" aria-hidden="true"><b></b><b></b><b></b></span>Now playing<span class="song-name"> · Midnight Pages, a lo-fi loop made in code</span></span>
-    <span class="title" aria-live="polite">Intro</span>
-    <span class="progress" aria-hidden="true"><i></i></span>
+<!-- Liner notes: details for each record -->
+<aside class="liner" id="liner" aria-hidden="true" aria-labelledby="linerTitle">
+  <button class="liner-close" type="button" id="linerClose" aria-label="Close liner notes">×</button>
+  <div id="linerBody"></div>
+</aside>
+<div class="liner-scrim" id="linerScrim"></div>
+
+<template id="notes-saarthi">
+  <span class="eyebrow">A1 · Liner notes</span>
+  <h3 id="linerTitle">Saarthi</h3>
+  <div class="meta"><span class="pill">Information retrieval</span><span class="pill">Team of 3</span></div>
+  <img class="liner-shot" src="saarthi.webp" alt="Saarthi answering a Hinglish question about failing an exam, with each sentence checked against a cited Gita verse" width="660" height="720" loading="lazy">
+  <p>Ask an everyday question in English, Hindi or Hinglish, like "exam mein fail ho gaya, ab kya karun?", and Saarthi answers from real Bhagavad Gita verses. Every sentence about a verse is checked against that verse, and anything it doesn't support is removed.</p>
+  <p><b>How it works:</b> keyword search (BM25) and multilingual meaning search, merged with Reciprocal Rank Fusion, then re-ranked with PageRank over 1,716 cross-references between verses. An LLM writes the answer from the top five verses, and an NLI fact-checker drops any unsupported sentence.</p>
+  <div class="liner-stats">
+    <div><b>94.6%</b><span>of cited sentences supported by their verse, vs 62.7% for plain RAG</span></div>
+    <div><b>+53%</b><span>nDCG@5 over plain RAG on 80 held-out questions</span></div>
+    <div><b>0.047 → 0.153</b><span>Hinglish search quality after translating first, level with English</span></div>
   </div>
-  <button type="button" aria-label="Play ambient sound" aria-pressed="false"></button>
-</div>
+  <p><b>My part:</b> multilingual queries, LLM query rewriting, meaning search, answers and fact-checking, the pipeline, and the app design.</p>
+  <ul class="tags"><li>Python</li><li>BM25</li><li>Multilingual embeddings</li><li>PageRank</li><li>NLI fact-checking</li><li>Streamlit</li></ul>
+  <div class="actions"><a class="btn primary" href="https://github.com/anvii24/saarthi" target="_blank" rel="noopener">Code and results</a></div>
+</template>
+
+<template id="notes-safeshare">
+  <span class="eyebrow">A2 · Liner notes</span>
+  <h3 id="linerTitle">SafeShare</h3>
+  <div class="meta"><span class="pill">Privacy</span><span class="pill">Solo</span><span class="pill live">Live</span></div>
+  <p>A privacy-first web app that hides Aadhaar, PAN, bank and phone numbers on document photos before you share them, entirely on your phone with no uploads.</p>
+  <p><b>How it works:</b> on-device text recognition in English and Hindi, rule-based detectors with checksum validation, QR code masking, and solid masks on a fresh, metadata-free image. It installs on your phone and works offline.</p>
+  <div class="liner-stats">
+    <div><b>34/34</b><span>sensitive items caught on the test set, up from 33 after testing found a bug</span></div>
+    <div><b>0</b><span>uploads: nothing ever leaves the device</span></div>
+  </div>
+  <ul class="tags"><li>React</li><li>TypeScript</li><li>On-device OCR</li><li>English + Hindi</li><li>Works offline</li></ul>
+  <div class="actions">
+    <a class="btn primary" href="safeshare.html">Read the case study</a>
+    <a class="btn" href="https://safeshare-nine.vercel.app/" target="_blank" rel="noopener">Try it</a>
+    <a class="btn" href="https://github.com/anvii24/safeshare" target="_blank" rel="noopener">Code</a>
+  </div>
+</template>
+
+<template id="notes-mythtrace">
+  <span class="eyebrow">A3 · Liner notes</span>
+  <h3 id="linerTitle">MythTrace</h3>
+  <div class="meta"><span class="pill">Information retrieval</span><span class="pill">Team of 3</span></div>
+  <p>A health Q&amp;A system that answers only from 1,000 trusted MedlinePlus pages. We attacked it with 16 fake pages built on real Indian health myths, then defended it with search techniques written from scratch.</p>
+  <div class="liner-stats">
+    <div><b>0 of 96</b><span>hand-checked answers repeated a myth</span></div>
+    <div><b>16 → 5</b><span>fake pages reaching the AI's top five sources, out of 16; every fake website was blocked</span></div>
+  </div>
+  <ul class="tags"><li>Python</li><li>BM25 + tf-idf</li><li>PageRank</li><li>RAG</li><li>LLM API</li></ul>
+  <div class="actions">
+    <a class="btn primary" href="mythtrace.html">Read the case study</a>
+    <a class="btn" href="https://github.com/anvii24/mythtrace" target="_blank" rel="noopener">Code</a>
+  </div>
+</template>
+
+<template id="notes-nova">
+  <span class="eyebrow">A4 · Liner notes</span>
+  <h3 id="linerTitle">Nova's Climb</h3>
+  <div class="meta"><span class="pill">Study companion</span><span class="pill">Solo</span><span class="pill live">Live</span></div>
+  <img class="liner-shot" src="nova.webp" alt="Nova, a little glowing alien-fairy on a cloud, floats up a night mountain trail lit by golden lanterns" width="720" height="800" loading="lazy">
+  <p>A study companion app. Nova, a little alien-fairy on a cloud, climbs a starlit mountain as you finish focus sessions, under a sky that follows the real time of day. It has a focus mode, a study journal, and a radio of four music stations.</p>
+  <div class="liner-stats">
+    <div><b>0</b><span>audio files: every song, the rain and the campfire are composed live in code</span></div>
+    <div><b>Offline</b><span>installs on an iPad or laptop and works without internet</span></div>
+  </div>
+  <ul class="tags"><li>JavaScript</li><li>SVG animation</li><li>Web Audio API</li><li>Installable web app</li></ul>
+  <div class="actions">
+    <a class="btn primary" href="https://novas-climb.vercel.app/" target="_blank" rel="noopener">Try it</a>
+    <a class="btn" href="https://github.com/anvii24/nova" target="_blank" rel="noopener">Code</a>
+  </div>
+</template>
+
+<!-- The tuner: this is the navigation -->
+<nav class="tuner" id="tuner" aria-label="Stations">
+  <div class="lcd" aria-live="polite">
+    <span class="onair-dot" aria-hidden="true"></span>
+    <span class="band">FM</span>
+    <b id="lcdFreq">88.1</b>
+    <span id="lcdName">ON AIR</span>
+  </div>
+  <div class="dial" id="dial">
+    <div class="scale" aria-hidden="true"></div>
+    <div class="marks" id="marks"></div>
+    <div class="needle" id="needle" aria-hidden="true"></div>
+  </div>
+  <div class="tuner-btns">
+    <button class="tbtn" type="button" id="prevSt" aria-label="Previous station"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="tbtn" type="button" id="nextSt" aria-label="Next station"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="tbtn sound" type="button" id="soundBtn" aria-pressed="false" aria-label="Turn the radio sound on"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="x" d="M16.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="eqbars" aria-hidden="true"><b></b><b></b><b></b></span><span class="sound-txt">Sound off</span></button>
+  </div>
+</nav>
 
 <script src="site.js"></script>
-<script>
-  // Copy email
-  (function () {
-    var btn = document.getElementById("copy-email");
-    if (!btn) return;
-    btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy");
-      function done() { btn.textContent = "Copied!"; setTimeout(function () { btn.textContent = "Copy"; }, 1600); }
-      function select() {
-        var el = document.getElementById("email-value");
-        var range = document.createRange(); range.selectNodeContents(el);
-        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
-        btn.textContent = "Selected";
-      }
-      try { navigator.clipboard.writeText(text).then(done, select); } catch (e) { select(); }
-    });
-  })();
-</script>
+<script src="radio.js"></script>
 </body>
 </html>
