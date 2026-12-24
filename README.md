@@ -1,13 +1,16 @@
 # Anvi Gupta — portfolio
 
-Plain HTML and CSS, no build step.
+Plain HTML, CSS and JavaScript, no build step. All files stay in one folder (no subfolders).
 
-- `index.html` — home page, set up as a night radio: each tab is a station
-- `radio.css`, `radio.js` — the tuner, tabs, liner notes and the radio music (made in code)
-- `safeshare.html`, `mythtrace.html` — case studies
-- `styles.css` — shared styles (colours and fonts are at the top)
-- `site.js` — starfield background (and the "now playing" bar on case study pages)
-- `*.webp`, `favicon.svg` — images (all files stay in one folder, no subfolders)
+- `index.html` — home page
+- `styles.css` — layout and components
+- `theme.css` — colours and fonts (beige, dark green, moss, midnight green, rosy brown; Fraunces + Inter)
+- `theme.js` — small animations: name reveal, interest train, fade-in on scroll, number count-up, top bar, copy email
+- `watercolor.webp` — the watercolour wash behind the top section
+- `paper.webp` — the embossed paper texture behind the rest of the page
+- `mythtrace.html`, `safeshare.html` — case studies
+- `*.webp`, `favicon.svg`, `og-image.png` — images
+- `Anvi_Gupta_Resume.pdf` — résumé
 
 To preview: open `index.html` in a browser.
 To deploy: import this repo at vercel.com/new (framework preset: Other, no build command).

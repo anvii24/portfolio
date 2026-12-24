@@ -13,15 +13,35 @@
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="Anvi Gupta portfolio: a UFO among orbiting interests on a starry night sky">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#07080f">
+<meta name="theme-color" content="#F7F4D5">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Hanken+Grotesk:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Space+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
+<style>
+/* Lotus theme: same colours and fonts as the home page */
+:root {
+  --bg: #F7F4D5; --bg-2: #EFEBC8; --surface: rgba(10, 51, 35, 0.04); --surface-2: rgba(10, 51, 35, 0.07);
+  --line: rgba(10, 51, 35, 0.14); --line-2: rgba(10, 51, 35, 0.24);
+  --fg: #0A3323; --muted: #33574a; --faint: #5f7a5a;
+  --glow: #105666; --rose: #D3968C; --gold: #a85a4e; --on-glow: #F7F4D5;
+  --chart-a: #105666; --chart-b: #D3968C;
+  --serif: "Fraunces", Georgia, serif; --sans: "Inter", system-ui, sans-serif;
+  --mono: "Inter", system-ui, sans-serif; --hand: "Inter", system-ui, sans-serif;
+}
+body { background: #F7F4D5 url("paper.webp") 0 0 / 900px auto repeat; padding-bottom: 0; }
+h1, h2 { font-weight: 450; letter-spacing: -0.02em; font-variation-settings: "opsz" 144; }
+h1 em, h2 em { font-style: normal !important; color: #a85a4e !important; text-shadow: none !important; }
+.hand, .eyebrow { font-family: var(--sans); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #839958; }
+.wordmark .dot { background: #105666; color: #F7F4D5; box-shadow: none; }
+.btn.primary:hover, .btn:hover { box-shadow: none; }
+.callout { font-style: normal; color: #0A3323; border-left-color: #D3968C; }
+.mrow .fill.a, .mrow .fill.b, .key-a, .key-b { box-shadow: none; }
+.panel, .stat, .chart { backdrop-filter: none; -webkit-backdrop-filter: none; }
+</style>
 </head>
 <body>
-<canvas id="stars" aria-hidden="true"></canvas>
 <div class="page">
 
 <header class="topbar">
@@ -176,6 +196,5 @@
   </div>
 </footer>
 </div>
-<script src="site.js"></script>
 </body>
 </html>
